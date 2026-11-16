@@ -1,0 +1,26 @@
+{
+  "project": "C1 smart vacuum grain storage",
+  "publisher": "waxhjw",
+  "publication_date": "2026-11-16",
+  "distribution": "firmware-only",
+  "source_code_published": false,
+  "firmware_modified": false,
+  "versions": [
+    {
+      "snapshot": "20261028",
+      "bin": "C1_20261028.bin",
+      "hex": "C1_20261028.hex",
+      "bytes": 8192,
+      "load_address": "0x08000000",
+      "sha256_bin": "8eb95e1fe060c23b4da2e6a335a0c0e49c826c7818c8771bbc32a4281333c154"
+    },
+    {
+      "snapshot": "20261106",
+      "bin": "C1_20261106.bin",
+      "hex": "C1_20261106.hex",
+      "bytes": 8192,
+      "load_address": "0x08000000",
+      "sha256_bin": "894abf9457c87d2753c95ca528a7668ae79044fce041095ff23de579aaca7d0d"
+    }
+  ]
+}
