@@ -2,7 +2,7 @@
   "project": "C1 smart vacuum grain storage",
   "publisher": "waxhjw",
   "publication_date": "2026-11-16",
-  "distribution": "firmware-only",
+  "distribution": "legacy-product-firmware-and-006-diagnostic-source",
   "source_code_published": false,
   "firmware_modified": false,
   "versions": [
@@ -21,6 +21,16 @@
       "bytes": 8192,
       "load_address": "0x08000000",
       "sha256_bin": "894abf9457c87d2753c95ca528a7668ae79044fce041095ff23de579aaca7d0d"
+    }
+  ],
+  "diagnostic_releases": [
+    {
+      "version": "0.6.1",
+      "label": "legacy-board diagnostic",
+      "source": "firmware/legacy-006-test",
+      "bin": "firmware/legacy-006-test/images/C1_DISPLAY_REFERENCE_006_v0.6.1.bin",
+      "hex": "firmware/legacy-006-test/images/C1_DISPLAY_REFERENCE_006_v0.6.1.hex",
+      "load_address": "0x08000000"
     }
   ]
 }
