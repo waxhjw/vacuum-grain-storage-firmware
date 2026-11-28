@@ -2,8 +2,8 @@
   "project": "C1 smart vacuum grain storage",
   "publisher": "waxhjw",
   "publication_date": "2026-11-16",
-  "distribution": "firmware-only",
-  "source_code_published": false,
+  "distribution": "legacy-firmware-and-c1b-source",
+  "source_code_published": true,
   "firmware_modified": false,
   "versions": [
     {
@@ -22,5 +22,15 @@
       "load_address": "0x08000000",
       "sha256_bin": "894abf9457c87d2753c95ca528a7668ae79044fce041095ff23de579aaca7d0d"
     }
-  ]
+  ],
+  "source_release": {
+    "version": "0.1.1",
+    "path": "firmware/c1b",
+    "target": "MS32C001BF24U7TR",
+    "published": "2026-11-28",
+    "profiles": [
+      "wide4",
+      "square6"
+    ]
+  }
 }
